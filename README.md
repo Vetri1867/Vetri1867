@@ -11,7 +11,7 @@
 Hi, I'm **Vetri Vendhan M** — a B.E. Computer Science & Engineering student at **Rajalakshmi Institute of Technology, Chennai**. I build full-stack web applications, NLP/AI-assisted developer tools, and data analytics solutions while strengthening my core systems and algorithmic foundations.
 
 - **Core Focus:** Full-Stack Web Development · Applied AI & NLP · Algorithms & OS Systems · Data Analytics
-- **Currently Exploring:** Japanese Language (JLPT N4/N3) & custom dark-mode HTML study quizzes with Tamil grammar mappings · AI media & audio automation pipelines (ElevenLabs API + Node.js)
+- **Currently Exploring:** Japanese Language (JLPT N4/N3)  · AI media & audio automation pipelines (ElevenLabs API + Node.js)
 
 ---
 
